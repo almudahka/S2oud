@@ -1,0 +1,475 @@
+# Dream_Evidence_YT — scene prompts
+contentMode: youtube-long-form
+prefix: drm-
+frames: 94
+
+## 1. 0:00 → 0-00.webp
+ماذا لو أصبحت أحلامك دليلا ضدك؟
+
+Visual: hook main character shocked beside giant dream cloud turning into courtroom evidence folder pointing at him [AR:دليل ضدك؟]
+
+## 2. 0:03 → 0-03.webp
+تفتح عينيك صباحا على طرقا قوي على الباب.
+
+Visual: main character jolts awake in bed morning room loud knock lines radiating from closed door scared eyes
+
+## 3. 0:06 → 0-06.webp
+تنظر إلى الساعة، ثم إلى هاتفك، ولا تجد أي رسالة أو مكالمة فائتة.
+
+Visual: main character checks bedside clock then phone screen empty no missed call icons confused
+
+## 4. 0:12 → 0-12.webp
+تتجه نحو الباب، وأنت تحاول تذكر الحلم الذي أيقظك قبل دقائق.
+
+Visual: main character walking toward door foggy dream bubble floating behind trying to remember
+
+## 5. 0:17 → 0-17.webp
+كان غريبا ومخيفا، لكنه مجرد حلم، وسيختفي حال ما يبدأ يومك.
+
+Visual: scary weird dream bubble shrinking fading as morning sunlight starts day relieved shrug
+
+## 6. 0:22 → 0-22.webp
+تفتح الباب، فتجد شخصين يحملان إشارة رسمية
+
+Visual: main character opens door two plain stick official agents holding badge shapes standing serious
+
+## 7. 0:26 → 0-26.webp
+يطلبان منك ارتداء ملابسك ومرافقتهما للتحقيق.
+
+Visual: agents gesture dress and come with us for investigation main character tense in doorway
+
+## 8. 0:29 → 0-29.webp
+تسأل عن السبب، فيعرض أحدهما مقطعا مسجلا من حلمك الليلة الماضية.
+
+Visual: main character asking why one plain stick agent holds tablet showing recorded dream clip of him
+
+## 9. 0:34 → 0-34.webp
+تظهر فيه وأنت تلاحق رجلا تعرفه، ثم تدفعه من فوق مبنى مرتفع.
+
+Visual: dream screen metaphor main character chasing plain stick coworker then symbolic push near tall building edge no gore shocked
+
+## 10. 0:40 → 0-40.webp
+تضحك في البداية لأن الأمر غير منطقي.
+
+Visual: main character laughing disbelief absurd dream evidence ridiculous
+
+## 11. 0:42 → 0-42.webp
+أنت لم تفعل شيئا، وحتى داخل الحلم لم تكن تعرف لماذا حدث ذلك.
+
+Visual: main character confused shrug empty hands even inside dream question marks why it happened
+
+## 12. 0:48 → 0-48.webp
+لكن الرجل أمامك لا يضحك.
+
+Visual: plain stick agent stern cold face no smile main character smile fading
+
+## 13. 0:50 → 0-50.webp
+في هذا العالم أصبحت الأجهزة قادرة على قراءة نشاط العقل أثناء النوم
+
+Visual: sleeping main character head with scanner device reading brain wave activity at night
+
+## 14. 0:54 → 0-54.webp
+وتحويل أجزاء من الأحلام إلى صور تقريبية.
+
+Visual: brain fragments converting into rough approximate dream images on a device screen
+
+## 15. 0:58 → 0-58.webp
+لم تعد أحلامك تختفي عند الاستيقاظ.
+
+Visual: dream bubbles locked in glass jars not vanishing when main character wakes up
+
+## 16. 1:01 → 1-01.webp
+كل ليلة تحفظ داخل ملف يحمل اسمك، مثل سجل طبي أو سجل جنائي.
+
+Visual: night after night dream files stacked named folder beside medical chart and criminal record icons
+
+## 17. 1:07 → 1-07.webp
+في مركز التحقيق يخبرونك أنك لست متهما بارتكاب جريمة، ليس بعد.
+
+Visual: investigation center desk plain stick agents tell main character not accused yet empty charge stamp
+
+## 18. 1:12 → 1-12.webp
+لكن النظام صنفك على أنك شخص قد يشكل خطرا في المستقبل.
+
+Visual: system dashboard labels main character as future danger risk profile glowing warning silhouette
+
+## 19. 1:17 → 1-17.webp
+يسألونك عن الرجل الذي ظهر في حلمك.
+
+Visual: plain stick agents point at dream-man silhouette questioning main character
+
+## 20. 1:20 → 1-20.webp
+تقول إنه زميل قديم لم تتحدث معه منذ سنوات.
+
+Visual: main character and faded plain stick old coworker separated by years calendar gap
+
+## 21. 1:24 → 1-24.webp
+يسألونك إن كنت تكرهه، تقول لا.
+
+Visual: agents ask hate question main character firmly shakes head no broken heart icon crossed out
+
+## 22. 1:27 → 1-27.webp
+ثم يعرضون لك حلما آخر. رأيت فيه نفسك تصرخ في وجهه.
+
+Visual: second dream clip on tablet main character screaming angrily at plain stick coworker face
+
+## 23. 1:31 → 1-31.webp
+وحلما ثالثا يظهر فيه منزله وهو يحترق.
+
+Visual: third dream clip plain stick coworker house with symbolic fire flames main character watching horrified
+
+## 24. 1:35 → 1-35.webp
+فجأة لم يعد الأمر يبدو لهم كحلم عشوائي.
+
+Visual: agents connect three dream clips into clear pattern board no longer random
+
+## 25. 1:38 → 1-38.webp
+أصبح نمطا. تخرج بعد ساعات لكنك لا تعود إلى حياتك القديمة.
+
+Visual: main character exits investigation center hours later old life doorway sealed closed behind
+
+## 26. 1:43 → 1-43.webp
+تصل إلى عملك فتكتشف أن تصريح دخولك موقوف.
+
+Visual: main character at office door work badge access denied big red block symbol
+
+## 27. 1:47 → 1-47.webp
+الشركة قرأت تقرير أحلامك
+
+Visual: company desk staff reading main character dream report folder serious
+
+## 28. 1:51 → 1-51.webp
+وقررت أنك غير مناسب للتعامل مع معلومات مهمة.
+
+Visual: decision stamp unfit for sensitive documents lock icons around main character
+
+## 29. 1:54 → 1-54.webp
+مديرك يعتذر ويقول إن القرار مؤقت.
+
+Visual: plain stick boss apologizing temporary decision hand on shoulder main character tense
+
+## 30. 1:57 → 1-57.webp
+لكنك تعرف أن كلمة مؤقت قد تستمر سنوات.
+
+Visual: calendar marked temporary stretching into long years main character weary knowing look
+
+## 31. 2:01 → 2-01.webp
+تعود إلى المنزل فتجد شريكتك تنتظرك وهي تحمل هاتفها.
+
+Visual: home doorway partner plain stick figure waiting holding phone tense worried stance
+
+## 32. 2:06 → 2-06.webp
+وصلها مقطع من حلم رأيت فيه شخصا آخر.
+
+Visual: partner phone shows dream clip main character with another plain stick person different silhouette
+
+## 33. 2:09 → 2-09.webp
+تحاول أن تشرح أنك لم تختر الحلم ولا الشخص ولا ما حدث.
+
+Visual: main character explaining with open hands did not choose dream or person or events
+
+## 34. 2:14 → 2-14.webp
+لكنها تسألك سؤالا لا تملك له جوابا. لماذا اختار عقلك هذا الشخص تحديدا؟
+
+Visual: partner asking hard question main character silent empty answer bubble why this person specifically [AR:لماذا هذا؟]
+
+## 35. 2:20 → 2-20.webp
+وفي لحظة واحدة يتحول شيء لم تقله ولم تفعله
+
+Visual: tiny unspoken undone dream spark glowing between the couple
+
+## 36. 2:24 → 2-24.webp
+إلى أزمة حقيقية في حياتك.
+
+Visual: spark explodes into huge real-life relationship crisis storm around home
+
+## 37. 2:27 → 2-27.webp
+خلال أشهر يتغير المجتمع كله.
+
+Visual: city skyline months later society shifting whole world mood cooler surveillance
+
+## 38. 2:29 → 2-29.webp
+شركات التوظيف تطلب سجل الأحلام قبل توقيع العقود.
+
+Visual: employers demand dream-record folder before signing job contract
+
+## 39. 2:33 → 2-33.webp
+شركات التأمين ترفع أسعارها على من تتكرر في أحلامه الحوادث أو الأمراض.
+
+Visual: insurance desk raising price arrows for repeated accident and illness dream icons
+
+## 40. 2:39 → 2-39.webp
+المدارس تراقب أحلام الطلاب بحثا عن إشارات العنف.
+
+Visual: school classroom monitors scanning student dream screens for violence warning signs symbolic
+
+## 41. 2:43 → 2-43.webp
+والأزواج يتبادلون ملفات أحلامهم كما يتبادلون الفحوصات الطبية.
+
+Visual: couple exchanging dream file folders like medical checkup papers
+
+## 42. 2:48 → 2-48.webp
+في البداية يقول الجميع إن النظام سيمنع الجرائم قبل وقوعها.
+
+Visual: crowd of plain stick people cheering crime-prevention shield system before crime happens
+
+## 43. 2:53 → 2-53.webp
+إذا حلم شخص مرارا بمهاجمة مكان معين، أليس من الأفضل مراقبته؟
+
+Visual: repeat dream of attacking a place map pin then surveillance eye is monitoring better question
+
+## 44. 2:58 → 2-58.webp
+وإذا رأى أحدهم نفسه يؤذي شخصا، ألا يجب إبعاده عنه؟
+
+Visual: dream of harming someone then keep-away barrier between two figures logical question
+
+## 45. 3:03 → 3-03.webp
+السؤال يبدو منطقيا حتى ترى حلما لا يشبهك.
+
+Visual: logical question mark then mirror shows dream-self unlike real main character shocked
+
+## 46. 3:06 → 3-06.webp
+ترى نفسك تسرق من شخص تحبه، أو تهرب من حادث بدلا من مساعدة المصابين،
+
+Visual: shameful dream montage steal from loved one and flee accident instead of helping injured symbolic
+
+## 47. 3:12 → 3-12.webp
+أو تترك عائلتك وتختفي، تستيقظ وأنت تشعر بالخجل
+
+Visual: dream leave family vanish into fog then main character wakes ashamed head down
+
+## 48. 3:16 → 3-16.webp
+رغم أنك لم تتخذ أي قرار.
+
+Visual: main character empty hands no decision made innocent shrug
+
+## 49. 3:18 → 3-18.webp
+لكن الجهاز لا يسجل شعورك بعد الاستيقاظ، يسجل الصورة فقط.
+
+Visual: device records cold dream image only ignores guilty feeling after waking
+
+## 50. 3:23 → 3-23.webp
+وهنا تظهر المشكلة التي تجاهلها القانون.
+
+Visual: law book with ignored blind spot gap spotlight problem appearing
+
+## 51. 3:27 → 3-27.webp
+الأحلام ليست اعترافات سرية.
+
+Visual: dreams not secret confession stamp crossed out [AR:ليست اعترافات]
+
+## 52. 3:29 → 3-29.webp
+أثناء النوم يعيد العقل ترتيب أجزاء من الذكريات والمشاعر،
+
+Visual: sleeping brain reshuffling memory and feeling puzzle pieces
+
+## 53. 3:34 → 3-34.webp
+ثم يجمعها داخل قصص غريبة وغير منطقية.
+
+Visual: reshuffled pieces forming weird illogical collage story cloud
+
+## 54. 3:37 → 3-37.webp
+قد يظهر في الحلم شيء تخاف منه، لا شيء تريده.
+
+Visual: dream shows feared shadow object not desired heart want icon crossed out
+
+## 55. 3:41 → 3-41.webp
+وقد تفعل فيه شيء يصدمك لأنك في الواقع ترفضه تماما.
+
+Visual: dream-self doing shocking act while awake main character rejects it with stop hands
+
+## 56. 3:45 → 3-45.webp
+الحلم ليس خطة واضحة لما ستفعله بعد الاستيقاظ.
+
+Visual: clear waking action plan blueprint crossed out dream is not that
+
+## 57. 3:49 → 3-49.webp
+إنه خليط من صور وذكريات وخوف وخيال، وقد لا تملك السيطرة على مساره.
+
+Visual: swirling mix images memories fear imagination no steering wheel main character loses control of path
+
+## 58. 3:55 → 3-55.webp
+ومع ذلك لا يستطيع الناس تجاهل ما شاهدوه.
+
+Visual: plain stick people staring unable to look away from dream images they saw
+
+## 59. 3:59 → 3-59.webp
+الأم تعرف الآن أن ابنها حلم بموتها،
+
+Visual: mother plain stick figure learns son dreamed her death symbolic broken heart sad
+
+## 60. 4:02 → 4-02.webp
+والصديق رأى أنك ضربته، والمدير شاهدك وأنت تسرق الشركة.
+
+Visual: friend saw dream hit and boss saw dream steal from company grouped broken trust icons
+
+## 61. 4:06 → 4-06.webp
+الجميع يقول إن الأحلام ليست حقيقية، لكن صورتك داخل عقولهم تغيرت.
+
+Visual: people say dreams not real while their mind-portraits of main character darken and change
+
+## 62. 4:12 → 4-12.webp
+قد لا تدان في المحكمة، لكن ربما تدان داخل كل علاقة حولك.
+
+Visual: court not guilty stamp then every relationship around him shows silent social guilty faces
+
+## 63. 4:17 → 4-17.webp
+بعد سنوات يبدأ الناس بمحاولة التحكم في نومهم.
+
+Visual: years later people trying to control sleep with rules and bedtime shields
+
+## 64. 4:20 → 4-20.webp
+يتجنبون الأفلام المخيفة ليس لأنها تؤذيهم، بل خوفا من ظهورها في أحلامهم.
+
+Visual: avoid scary movie screen not from hurt but fear it will replay inside dream cloud
+
+## 65. 4:26 → 4-26.webp
+ويحاولون ألا يفكروا في أشخاص معينين قبل النوم،
+
+Visual: main character forcing mind blank blocking certain people faces before bed
+
+## 66. 4:30 → 4-30.webp
+ويشترون أدوية تقلل الأحلام.
+
+Visual: buying dream-reducing medicine bottles at counter anxious shoppers
+
+## 67. 4:33 → 4-33.webp
+لأن الحلم الذي لا تتذكره أنت قد يتذكره الجهاز.
+
+Visual: main character forgets dream fog while device still stores glowing remembered file
+
+## 68. 4:37 → 4-37.webp
+لكن كلما قلت لنفسك لا تحلم بهذا الشخص، أصبح آخر شيء تفكر فيه قبل أن تنام.
+
+Visual: ironic loop saying do not dream of person makes that face the last thought before sleep
+
+## 69. 4:43 → 4-43.webp
+وتبدأ أخطر نتيجة للنظام. الناس لا يخافون من النوم فقط، يخافون من أنفسهم.
+
+Visual: most dangerous result people fear sleep pillow and also fear their own inner shadow self
+
+## 70. 4:49 → 4-49.webp
+بعد عام من التحقيق الأول، تستيقظ على الطرق نفسه.
+
+Visual: one year later same morning knock wake main character dread deja vu
+
+## 71. 4:53 → 4-53.webp
+هذه المرة لا يسألونك عن زميلك القديم.
+
+Visual: agents arrive not holding old coworker photo this time different serious folder
+
+## 72. 4:56 → 4-56.webp
+يخبرونك أن رجلا قتل بالطريقة نفسها التي ظهرت في حلمك الأول.
+
+Visual: news that a man was killed matching first dream method symbolic outline matching dream screen no gore
+
+## 73. 5:01 → 5-01.webp
+المكان متشابه، والتفاصيل قريبة.
+
+Visual: side by side dream location and real location nearly matching details close
+
+## 74. 5:04 → 5-04.webp
+أنت متأكد أنك لم تغادر المنزل، ولديك تسجيل يثبت ذلك.
+
+Visual: main character sure stayed home security recording proves alibi checkmark
+
+## 75. 5:09 → 5-09.webp
+إذن أنت بريء، لكن الشرطة تطرح احتمالا آخر.
+
+Visual: innocent stamp then police raise another theory arrow twist
+
+## 76. 5:12 → 5-12.webp
+ماذا لو شاهد شخص حلمك المسرب، ثم نفذه؟
+
+Visual: leaked dream file watched by stranger then stranger copies the act shadow [AR:ماذا لو؟]
+
+## 77. 5:16 → 5-16.webp
+فجأة لم يعد حلمك دليلا على جريمة ارتكبتها.
+
+Visual: dream evidence stamp no longer proving main character committed the crime
+
+## 78. 5:20 → 5-20.webp
+أصبح خطة لجريمة ارتكبها شخص آخر.
+
+Visual: dream transforms into blueprint plan used by another plain stick criminal
+
+## 79. 5:23 → 5-23.webp
+وأنت لا تعرف هل أنت شاهد، أم ضحية، أم متهم،
+
+Visual: main character at three-way fork witness victim or accused question marks
+
+## 80. 5:27 → 5-27.webp
+أم مجرد عقل صنع قصة أثناء النوم، ثم حولها العالم إلى حقيقة.
+
+Visual: or just a sleeping mind that made a story then the world turned it into reality
+
+## 81. 5:32 → 5-32.webp
+يضعون أمامك ورقة، ويطلبون منك الموافقة على فحص كل أحلامك السابقة.
+
+Visual: consent paper placed before main character approve examine all past dream archive
+
+## 82. 5:37 → 5-37.webp
+ربما يجدون بينها ما يقود إلى القاتل،
+
+Visual: searching dream archive maybe path arrow leading to killer silhouette
+
+## 83. 5:41 → 5-41.webp
+وربما يجدون أشياء أخرى لم يكن من المفترض أن يراها أي إنسان.
+
+Visual: archive opens private forbidden dream vault things no human should see
+
+## 84. 5:45 → 5-45.webp
+أحلاما عن عائلتك، عن مخاوفك، عن أشخاص فقدتهم،
+
+Visual: private dream collage family fears and lost people soft memorial icons
+
+## 85. 5:49 → 5-49.webp
+وعن نسخة منك لا تعرفها ولا تستطيع الدفاع عنها.
+
+Visual: unknown shadow version of main character he cannot recognize or defend
+
+## 86. 5:53 → 5-53.webp
+أمامك خياران.
+
+Visual: main character facing two glowing path choices fork road [AR:خياران]
+
+## 87. 5:55 → 5-55.webp
+ترفض وتحمي آخر مكان خاص داخل عقلك، لكنك قد تترك قاتلا حرا،
+
+Visual: choice A refuse protect last private mind lock maybe leave killer free walking away
+
+## 88. 6:01 → 6-01.webp
+أو توافق وتفتح كل أحلامك للشرطة،
+
+Visual: choice B agree open every dream folder to plain stick police
+
+## 89. 6:04 → 6-04.webp
+وأنت تعرف أنها قد تبرئك من جريمة واحدة، ثم تحاكمك على ألف شيء لم تفعله.
+
+Visual: may clear one crime then judge him for thousand undone dream acts stacked
+
+## 90. 6:10 → 6-10.webp
+فماذا ستختار؟
+
+Visual: big choice question main character between two paths [AR:ماذا تختار؟]
+
+## 91. 6:14 → 6-14.webp
+وهل يحق للعالم أن يعرف ما يحدث داخل عقلك، إذا كان ذلك قد ينقذ حياة إنسان؟
+
+Visual: ethics scale world right to know mind versus saving a life glowing
+
+## 92. 6:17 → 6-17.webp
+أم أن الحلم يجب أن يبقى المكان الوحيد الذي لا تستطيع القوانين دخوله؟
+
+Visual: dream as last private sanctuary door laws and police cannot enter soft protected space
+
+## 93. 6:22 → 6-22.webp
+فكر جيدا قبل أن تنام الليلة،
+
+Visual: main character in bed thinking carefully before sleep tonight warning pause
+
+## 94. 6:25 → 6-25.webp
+لأنك قد تستيقظ بريئا، لكن حلمك قد يشهد ضدك.
+
+Visual: wake innocent morning light while dream cloud points accusing finger like witness against him [AR:حلمك يشهد]
+
