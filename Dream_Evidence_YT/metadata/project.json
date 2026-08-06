@@ -1,10 +1,11 @@
 {
-  "status": "pending_generation",
+  "status": "resized-1920x1080",
   "frames": 94,
   "aspectRatio": "16:9",
   "contentMode": "youtube-long-form",
   "resolution": "1920x1080",
   "title": "ماذا لو أصبحت أحلامك دليلا ضدك؟",
   "prefix": "drm-",
-  "duration": "~6:27"
+  "duration": "~6:27",
+  "ready": 94
 }
